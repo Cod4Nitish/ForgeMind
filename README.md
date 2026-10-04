@@ -443,6 +443,10 @@ The demo video is not linked here yet. A link will be added once it is published
 - Run history and an audit log.
 - Multiple repositories, projects and channels selected from a server-side allowlist.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 ---
 
 <sub>ForgeMind was built for Build with Swytchcode, Gurgaon Edition (Track 1: AI Software Engineer).</sub>
