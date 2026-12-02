@@ -8,7 +8,7 @@ Built for **Build with Swytchcode, Gurgaon Edition**, Track 1: AI Software Engin
 
 Open it and press **Execute**. The public deployment runs in **Demo sandbox** mode: the real LangGraph workflow runs end to end against simulated GitHub, Jira and Slack data, so nothing is sent to external systems. See [Deployment](#20-deployment).
 
-![Next.js](https://img.shields.io/badge/Next.js-16-black) ![LangGraph.js](https://img.shields.io/badge/LangGraph.js-1.4-blue) ![Claude](https://img.shields.io/badge/Claude-Opus%205-orange) ![Swytchcode](https://img.shields.io/badge/execution-Swytchcode-purple) ![Tests](https://img.shields.io/badge/tests-vitest-green)
+![Next.js](https://img.shields.io/badge/Next.js-16-black) ![LangGraph.js](https://img.shields.io/badge/LangGraph.js-1.4-blue) ![Claude](https://img.shields.io/badge/Claude-Opus%205-orange) ![Swytchcode](https://img.shields.io/badge/execution-Swytchcode-purple) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ![ForgeMind Command Center: final result](docs/assets/screenshots/06-final-result.png)
 
@@ -442,6 +442,18 @@ The demo video is not linked here yet. A link will be added once it is published
 - More Swytchcode tools: GitHub labels and comments, Jira transitions, Slack threads.
 - Run history and an audit log.
 - Multiple repositories, projects and channels selected from a server-side allowlist.
+
+## Contributing
+
+Issues and pull requests are welcome. Before opening a PR, run the same checks the project relies on:
+
+```bash
+npm run lint
+npm run typecheck
+npm test          # deterministic: no network, no credentials
+```
+
+Keep secrets in `.env.local` only, and don't add new destinations or tools outside the server-side allowlist (see [Security](#18-security)).
 
 ## License
 
